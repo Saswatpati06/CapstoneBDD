@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="69.177" tests="3" skipped="0" failures="1" errors="0" timestamp="2025-09-07T08:53:10.264721Z">
+<testcase classname="Booking.com – Happy path flows" name="Search Puri hotels and apply filters with sorting" time="34.706">
+<system-out><![CDATA[
+Given I open Booking.com....................................................passed
+When I search for destination "Puri"........................................passed
+And I select check-in date "22 September 2025"..............................passed
+And I select check-out date "23 September 2025".............................passed
+And I submit the search.....................................................passed
+Then the results page for "Puri" is displayed...............................passed
+When I apply an available filter (e.g. "Free WiFi" or "Star rating")........passed
+And I open sort options.....................................................passed
+And I choose "Property rating (low to high)"................................passed
+Then the results list is updated accordingly................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking.com – Happy path flows" name="Open a specific hotel and choose room quantity" time="9.07">
+<system-out><![CDATA[
+Given I am on a hotel details page for "Sea beach Hotel UK-P Puri" with dates "22 September 2025" to "23 September 2025".passed
+When I click "Reserve"......................................................passed
+And I select "1" room in the room selection dropdown........................passed
+Then the booking step for room selection is updated for 1 room..............passed
+]]></system-out>
+</testcase>
+<testcase classname="Booking.com – Happy path flows" name="Enter guest details and proceed with booking" time="24.242">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for visibility of element located by By.name: firstname (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53393}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53393/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f1a1b058b50d7e33c4447aa2d9301b4f">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: firstname (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.157, chrome: {chromedriverVersion: 139.0.7258.154 (9e0d6b2b47f..., userDataDir: C:\Users\HP\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53393}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53393/devtoo..., se:cdpVersion: 139.0.7258.157, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f1a1b058b50d7e33c4447aa2d9301b4f
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at pages.BookingPages.openKnownBookingUrl(BookingPages.java:90)
+	at StepDefinitions.StepDefinitions.i_am_on_booking_details_page(StepDefinitions.java:101)
+	at ✽.I am on the booking details page for my selected room and dates(file:///C:/Users/HP/eclipse-workspacewipro/CapstoneBDD/src/test/resource/Features/Booking.feature:39)
+]]>
+</failure>
+<system-out><![CDATA[
+Given I am on the booking details page for my selected room and dates.......failed
+When I enter first name "Saswat"............................................skipped
+And I enter last name "Pati"................................................skipped
+And I enter email "saswatliku@gmail.com"....................................skipped
+And I enter phone "9556965987"..............................................skipped
+And I continue to the next step.............................................skipped
+And I submit the booking....................................................skipped
+Then I am taken to the next confirmation or payment step successfully.......skipped
+]]></system-out>
+</testcase>
+</testsuite>

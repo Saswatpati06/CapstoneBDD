@@ -5,8 +5,8 @@ import io.cucumber.testng.CucumberOptions;
 import org.testng.annotations.DataProvider;
 
 @CucumberOptions(
-    features = {"src/test/resource/Features/Booking"},
-    glue = {"com.wipro.capstone.steps", "com.wipro.capstone.support"},
+    features = {"src/test/resource/Features/Booking.feature"},
+    glue = {"StepDefinitions", "Hooks"},
     plugin = {
         "pretty",
         "summary",
